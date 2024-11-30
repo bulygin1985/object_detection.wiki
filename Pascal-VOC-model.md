@@ -1,0 +1,1 @@
+[link to model](https://github.com/bulygin1985/object_detection.wiki/pascal_voc_30img_state_dict.pt)
