@@ -1,1 +1,1 @@
-[Pascal VOC in COCO format](https://github.com/bulygin1985/object_detection/wiki/data/VOC_COCO)
+Pascal VOC in COCO format - folder `data/VOC_COCO`
